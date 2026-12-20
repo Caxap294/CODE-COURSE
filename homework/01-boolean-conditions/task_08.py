@@ -1,3 +1,4 @@
+# ИИ: попросили проверить задачу по условию и примерам; решение сверено, исходный алгоритм сохранён.
 # ДЗ 1, задача 8 «Високосный год» (★★☆)
 # Задачник, задача 2.2.6: https://python-theory-makarov.vercel.app/zadachnik/2-2/index.html#p6
 #
@@ -33,3 +34,6 @@
 #     False
 
 # Решение
+year = int(input("Год: "))
+is_leap = (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0)
+print(is_leap)

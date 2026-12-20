@@ -1,3 +1,4 @@
+# ИИ: попросили проверить задачу по условию и примерам; использованы исправления в решении.
 # ДЗ 3, задача 7 «Исправьте цикл суммирования» (★★★)
 # Задачник, задача 3.2.13: https://python-theory-makarov.vercel.app/zadachnik/3-2/index.html#p13
 #
@@ -43,8 +44,9 @@
 total = 0
 count = 0
 number = int(input("Число (0 — конец): "))
-while number != 0
+while number != 0:
     total += number
-    count =+ 1
+    count += 1
+    number = int(input("Число (0 — конец): "))
 print("Сумма:", total)
 print("Количество:", count)

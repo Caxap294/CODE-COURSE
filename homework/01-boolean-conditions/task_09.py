@@ -1,3 +1,4 @@
+# ИИ: попросили проверить задачу по условию и примерам; решение сверено, исходный алгоритм сохранён.
 # ДЗ 1, задача 9 «Скидка на один товар» (★★☆)
 # Задачник, задача 2.2.7: https://python-theory-makarov.vercel.app/zadachnik/2-2/index.html#p7
 #
@@ -41,3 +42,10 @@
 #     True
 
 # Решение
+first = int(input("Цена первого товара, руб.: "))
+second = int(input("Цена второго товара, руб.: "))
+
+if (first > 1000 and second <= 1000) or (first <= 1000 and second > 1000):
+    print(True)
+else:
+    print(False)

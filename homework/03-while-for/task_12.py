@@ -1,3 +1,4 @@
+# ИИ: попросили проверить задачу по условию и примерам; решение сверено, исходный алгоритм сохранён.
 # ДЗ 3, задача 12 «Слов в строке» (★★☆)
 # Задачник, задача 3.3.6: https://python-theory-makarov.vercel.app/zadachnik/3-3/index.html#p6
 #
@@ -28,3 +29,12 @@
 #     Слов: 0
 
 # Решение
+fraza = input("Фраза: ")
+if fraza == "":
+    print("Слов: 0")
+else:
+    count = 1
+    for i in fraza:
+        if i == " ":
+            count += 1
+    print(f"Слов: {count}")

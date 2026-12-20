@@ -1,3 +1,4 @@
+# ИИ: попросили проверить задачу по условию и примерам; решение сверено, исходный алгоритм сохранён.
 # ДЗ 3, задача 8 «Угадай число» (★★★)
 # Задачник, задача 3.2.15: https://python-theory-makarov.vercel.app/zadachnik/3-2/index.html#p15
 #
@@ -48,3 +49,18 @@
 #     Попытки закончились
 
 # Решение
+number = 37
+attempts = 5
+dogatka = int(input("Ваша догадка: "))
+for i in range(1, attempts + 1):
+    if dogatka < number:
+        print("Больше")
+    elif dogatka > number:
+        print("Меньше")
+    else:
+        print(f"Угадано с попытки {i}")
+        break
+    if i < attempts:
+        dogatka = int(input("Ваша догадка: "))
+else:
+    print("Попытки закончились")

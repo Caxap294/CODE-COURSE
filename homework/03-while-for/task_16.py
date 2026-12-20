@@ -1,3 +1,4 @@
+# ИИ: попросили проверить задачу по условию и примерам; решение сверено, исходный алгоритм сохранён.
 # ДЗ 3, задача 16 «Совершенное число» (★★★)
 # Задачник, задача 3.3.14: https://python-theory-makarov.vercel.app/zadachnik/3-3/index.html#p14
 #
@@ -34,3 +35,15 @@
 #     Не совершенное
 
 # Решение
+input_number = int(input("Натуральное число: "))
+if input_number == 1:
+    print("Не совершенное")
+else:
+    total = 0
+    for i in range(1, input_number):
+        if input_number % i == 0:
+            total += i
+    if total == input_number:
+        print("Совершенное")
+    else:
+        print("Не совершенное")

@@ -1,3 +1,4 @@
+# ИИ: попросили проверить задачу по условию и примерам; решение сверено, исходный алгоритм сохранён.
 # ДЗ 1, задача 7 «Упаковка без остатка» (★☆☆)
 # Задачник, задача 2.2.3: https://python-theory-makarov.vercel.app/zadachnik/2-2/index.html#p3
 #
@@ -28,3 +29,9 @@
 #     False
 
 # Решение
+bottle_count = int(input("Количество бутылок: "))
+
+if bottle_count % 6 == 0 and bottle_count % 4 == 0:
+    print("True")
+else:
+    print("False")

@@ -1,3 +1,4 @@
+# ИИ: попросили проверить задачу по условию и примерам; решение сверено, исходный алгоритм сохранён.
 # ДЗ 1, задача 1 «Можно ли купить товар» (★☆☆)
 # Задачник, задача 2.1.5: https://python-theory-makarov.vercel.app/zadachnik/2-1/index.html#p5
 #
@@ -39,3 +40,10 @@
 #     False
 
 # Решение
+tovar = int(input("Остаток на складе, шт.: "))
+price = int(input("Цена товара, руб.: "))
+money = int(input("Деньги у покупателя, руб.: "))
+if tovar > 0 and money >= price:
+    print(True)
+else:
+    print(False)

@@ -1,3 +1,4 @@
+# ИИ: попросили проверить задачу по условию и примерам; использованы исправления в решении.
 # ДЗ 3, задача 2 «Шаги за неделю» (★☆☆)
 # Задачник, задача 3.2.2: https://python-theory-makarov.vercel.app/zadachnik/3-2/index.html#p2
 #
@@ -35,3 +36,10 @@
 #     Всего шагов: 12000
 
 # Решение
+total_steps = 0
+steps = int(input("Шаги за день (0 — конец): "))
+while steps != 0:
+    total_steps += steps
+    steps = int(input("Шаги за день (0 — конец): "))
+
+print(f"Всего шагов: {total_steps}")

@@ -1,3 +1,4 @@
+# ИИ: попросили проверить задачу по условию и примерам; использованы исправления в решении.
 # ДЗ 3, задача 6 «Средний балл до нуля» (★★☆)
 # Задачник, задача 3.2.8: https://python-theory-makarov.vercel.app/zadachnik/3-2/index.html#p8
 #
@@ -46,3 +47,15 @@
 #     Средний балл: 4.50
 
 # Решение
+total = 0
+count = 0
+grade = int(input("Оценка (0 — конец): "))
+while grade != 0:
+    total += grade
+    count += 1
+    grade = int(input("Оценка (0 — конец): "))
+
+if count > 0:
+    print(f"Средний балл: {total / count:.2f}")
+else:
+    print("Оценок нет")

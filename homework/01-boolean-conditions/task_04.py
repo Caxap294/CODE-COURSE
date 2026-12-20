@@ -1,3 +1,4 @@
+# ИИ: попросили проверить задачу по условию и примерам; использованы исправления в решении.
 # ДЗ 1, задача 4 «Отправка заказа» (★★☆)
 # Задачник, задача 2.1.11: https://python-theory-makarov.vercel.app/zadachnik/2-1/index.html#p11
 #
@@ -44,3 +45,12 @@
 #     Позвонить покупателю: False
 
 # Решение
+is_paid = input("Заказ оплачен (да/нет): ") == "да"
+is_have = input("Товар есть (да/нет): ") == "да"
+is_address = input("Адрес указан (да/нет): ") == "да"
+
+can_send = is_paid and is_have and is_address
+need_call = is_paid and not is_address
+
+print("Можно отправлять:", can_send)
+print("Позвонить покупателю:", need_call)

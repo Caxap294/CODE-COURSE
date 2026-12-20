@@ -1,3 +1,4 @@
+# ИИ: попросили проверить задачу по условию и примерам; использованы исправления в решении.
 # ДЗ 3, задача 13 «Факториал» (★★☆)
 # Задачник, задача 3.3.7: https://python-theory-makarov.vercel.app/zadachnik/3-3/index.html#p7
 #
@@ -33,3 +34,11 @@
 #     10! = 3628800
 
 # Решение
+n = int(input("Число n: "))
+if n == 0:
+    print(f"{n}! = 1")
+else:
+    factorial = 1
+    for i in range(1, n + 1):
+        factorial *= i
+    print(f"{n}! = {factorial}")

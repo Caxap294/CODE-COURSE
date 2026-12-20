@@ -1,3 +1,4 @@
+# ИИ: попросили проверить задачу по условию и примерам; решение сверено, исходный алгоритм сохранён.
 # ДЗ 3, задача 4 «Сумма цифр числа» (★★☆)
 # Задачник, задача 3.2.6: https://python-theory-makarov.vercel.app/zadachnik/3-2/index.html#p6
 #
@@ -27,3 +28,11 @@
 #     Сумма цифр: 3
 
 # Решение
+input_number = int(input("Номер заказа: "))
+sum_of_numbers = 0
+
+while input_number > 0:
+    sum_of_numbers += input_number % 10
+    input_number //= 10
+
+print(f"Сумма цифр: {sum_of_numbers}")

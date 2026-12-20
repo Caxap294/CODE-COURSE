@@ -1,3 +1,4 @@
+# ИИ: попросили проверить задачу по условию и примерам; решение сверено, исходный алгоритм сохранён.
 # ДЗ 1, задача 6 «Исправьте проверку» (★★★)
 # Задачник, задача 2.1.14: https://python-theory-makarov.vercel.app/zadachnik/2-1/index.html#p14
 #
@@ -44,6 +45,6 @@
 # Решение: исправьте программу ниже
 age = int(input("Возраст: "))
 answer = input("Опыт работы есть (да/нет): ")
-has_experience = answer = "да"
-fits = age >= 18 and <= 65 and has_experience
-print("Подходит:" fits)
+has_experience = answer == "да"
+fits = age >= 18 and age <= 65 and has_experience
+print("Подходит:", fits)
